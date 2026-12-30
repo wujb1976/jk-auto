@@ -1,19 +1,11 @@
-# 构建报告 2026-12-30 13:20
+# 构建报告 2026-12-30 14:02
 
 - 源总数：228
-- 存活：150
-- 失效：78
+- 存活：153
+- 失效：75
 
 ## 失效清单
 
-- `py_douban` 豆瓣[py]（URLError）
-- `py_yangshipin` 直播[py]（URLError）
-- `py_shortfilm` 短剧[py]（URLError）
-- `py_maple` 枫叶[py]（URLError）
-- `py_juzong` 剧踪[py]（URLError）
-- `py_hongguo` 红果[py]（URLError）
-- `py_guazi` 瓜子[py]（URLError）
-- `py_pianku4k` 片库[py]（URLError）
 - `py_高清电影` 高清电影[py]（UnicodeEncodeError）
 - `py_奇优动漫` 奇优动漫[py]（UnicodeEncodeError）
 - `py_粤漫动漫` 粤漫动漫[py]（UnicodeEncodeError）
@@ -27,8 +19,8 @@
 - `瓜子影视` 瓜子｜影视（UnicodeEncodeError）
 - `哔哩直播py` 🌇｜哔哩｜直播（UnicodeEncodeError）
 - `网络直播` 🌇｜网络｜直播（UnicodeEncodeError）
-- `星芽短剧` 星芽｜短剧（URLError）
 - `爱听音乐py` ♦｜爱听｜音乐（UnicodeEncodeError）
+- `push_agent1` UC盘（HTTPError）
 - `影` 影（UnicodeEncodeError）
 - `短剧搜` 短剧搜（UnicodeEncodeError）
 - `漫国` 漫国（UnicodeEncodeError）
@@ -37,13 +29,18 @@
 - `西瓜` 西瓜（UnicodeEncodeError）
 - `懂骗` 懂骗（UnicodeEncodeError）
 - `移动` 移动（UnicodeEncodeError）
+- `山木` 山木（HTTPError）
+- `Acfun` Acfun（HTTPError）
 - `布布` 🐷布布（UnicodeEncodeError）
 - `哔幕` 哔哩4K（UnicodeEncodeError）
 - `我的哔哩` 我的哔哩（UnicodeEncodeError）
 - `华数` 🌀华数｜1920（UnicodeEncodeError）
+- `jieyingshi` 界影（HTTPError）
+- `文才影视` 🌾文才快看（HTTPError）
+- `鬼片网` 鬼屋（HTTPError）
+- `鬼` 鬼片之家（HTTPError）
 - `短剧｜聚合` 聚合剧➋（UnicodeEncodeError）
 - `哔哩直播` 📺哔哩｜点播（UnicodeEncodeError）
-- `剧王短剧` 剧王｜短剧（URLError）
 - `bilibili` B站｜星源（UnicodeEncodeError）
 - `爱听音乐` 📻爱听｜音乐（UnicodeEncodeError）
 - `咕噜1080p.py` 咕噜1080（UnicodeEncodeError）
@@ -79,8 +76,8 @@
 - `mgyy` 咪咕｜音乐（not cms payload）
 - `咪咕` 小咕｜星源（UnicodeEncodeError）
 - `小乐` 小乐｜星源（not cms payload）
-- `itv_08` 天堂┃弹幕（TimeoutError）
+- `itv_11` 天天┃影视（HTTPError）
 - `csp_xml_天空` ❤天空资源（not cms payload）
 - `csp_xml_飞速` ❤飞速资源（not cms payload）
-- `旺旺短剧` 旺旺短剧（TimeoutError）
-- `CNTV低分辨` CNTV低分辨（TimeoutError）
+- `旺旺短剧` 旺旺短剧（not cms payload）
+- `CNTV低分辨` CNTV低分辨（not cms payload）

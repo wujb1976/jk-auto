@@ -1,8 +1,62 @@
 {
   "name": "自用聚合接口",
-  "version": "2026-12-30 13:20",
+  "version": "2026-12-30 14:02",
   "notice": "自动构建：仅收录本次探活通过的源；仅供个人学习测试，内容版权归各站方所有",
   "sites": [
+    {
+      "key": "py_douban",
+      "name": "🎬影视｜豆瓣[py]",
+      "type": 3,
+      "api": "https://clun.top/py/douban.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_maple",
+      "name": "🎬影视｜枫叶[py]",
+      "type": 3,
+      "api": "https://clun.top/py/maple.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_juzong",
+      "name": "🎬影视｜剧踪[py]",
+      "type": 3,
+      "api": "https://clun.top/py/juzong.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_hongguo",
+      "name": "🎬影视｜红果[py]",
+      "type": 3,
+      "api": "https://clun.top/py/hongguo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_guazi",
+      "name": "🎬影视｜瓜子[py]",
+      "type": 3,
+      "api": "https://clun.top/py/guazi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_pianku4k",
+      "name": "🎬影视｜片库[py]",
+      "type": 3,
+      "api": "https://clun.top/py/pianku4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
     {
       "key": "py_huavod",
       "name": "🎬影视｜华视[py]",
@@ -328,15 +382,6 @@
       "filterable": 0
     },
     {
-      "key": "山木",
-      "name": "🎬影视｜山木",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "橘汁",
       "name": "🎬影视｜橘汁",
       "type": 3,
@@ -400,55 +445,10 @@
       "filterable": 0
     },
     {
-      "key": "Acfun",
-      "name": "🎬影视｜Acfun",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "jieyingshi",
-      "name": "🎬影视｜界影",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "文才影视",
-      "name": "🎬影视｜🌾文才快看",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/0LYlCj/%E6%96%87%E6%89%8D%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "丧尸",
       "name": "🎬影视｜丧尸",
       "type": 3,
       "api": "https://mpimg.cn/down.php/9678aa77539e99560d71475e0dd0fddd.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "鬼片网",
-      "name": "🎬影视｜鬼屋",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5EGnHd/%E9%AC%BC%E7%89%87%E7%BD%91.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "鬼",
-      "name": "🎬影视｜鬼片之家",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/nL1Acm/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -985,19 +985,19 @@
       "filterable": 1
     },
     {
-      "key": "itv_09",
-      "name": "🎬影视｜DD┃资源",
+      "key": "itv_08",
+      "name": "🎬影视｜天堂┃弹幕",
       "type": 1,
-      "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
+      "api": "http://dyttzy5.tv/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "itv_11",
-      "name": "🎬影视｜天天┃影视",
+      "key": "itv_09",
+      "name": "🎬影视｜DD┃资源",
       "type": 1,
-      "api": "http://www.zitv.cc/api.php/provide/vod",
+      "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1183,6 +1183,24 @@
       "filterable": 1
     },
     {
+      "key": "py_shortfilm",
+      "name": "🎭短剧｜短剧[py]",
+      "type": 3,
+      "api": "https://clun.top/py/shortfilm.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "星芽短剧",
+      "name": "🎭短剧｜星芽｜短剧",
+      "type": 3,
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "七星短剧",
       "name": "🎭短剧｜🌟丨七星丨短剧",
       "type": 3,
@@ -1196,6 +1214,15 @@
       "name": "🎭短剧｜甜圈短剧",
       "type": 3,
       "api": "https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "剧王短剧",
+      "name": "🎭短剧｜剧王｜短剧",
+      "type": 3,
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1309,19 +1336,19 @@
       "filterable": 1
     },
     {
-      "key": "央视PY",
-      "name": "📺直播｜丨央视丨",
+      "key": "py_yangshipin",
+      "name": "📺直播｜直播[py]",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
+      "api": "https://clun.top/py/yangshipin.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "push_agent1",
-      "name": "💾网盘｜UC盘",
+      "key": "央视PY",
+      "name": "📺直播｜丨央视丨",
       "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
+      "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
