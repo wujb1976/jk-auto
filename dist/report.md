@@ -1,0 +1,86 @@
+# 构建报告 2026-12-30 13:20
+
+- 源总数：228
+- 存活：150
+- 失效：78
+
+## 失效清单
+
+- `py_douban` 豆瓣[py]（URLError）
+- `py_yangshipin` 直播[py]（URLError）
+- `py_shortfilm` 短剧[py]（URLError）
+- `py_maple` 枫叶[py]（URLError）
+- `py_juzong` 剧踪[py]（URLError）
+- `py_hongguo` 红果[py]（URLError）
+- `py_guazi` 瓜子[py]（URLError）
+- `py_pianku4k` 片库[py]（URLError）
+- `py_高清电影` 高清电影[py]（UnicodeEncodeError）
+- `py_奇优动漫` 奇优动漫[py]（UnicodeEncodeError）
+- `py_粤漫动漫` 粤漫动漫[py]（UnicodeEncodeError）
+- `py_偷乐` 偷乐短剧[py]（UnicodeEncodeError）
+- `py_嗨皮` 嗨皮影视[py]（UnicodeEncodeError）
+- `py_云端` 云端影视[py]（UnicodeEncodeError）
+- `py_云速` 云速影视[py]（UnicodeEncodeError）
+- `py_农牧` 农牧影视[py]（UnicodeEncodeError）
+- `py_文才` 文才影视[py]（UnicodeEncodeError）
+- `山楂影视` 💥｜山楂 | 影视（UnicodeEncodeError）
+- `瓜子影视` 瓜子｜影视（UnicodeEncodeError）
+- `哔哩直播py` 🌇｜哔哩｜直播（UnicodeEncodeError）
+- `网络直播` 🌇｜网络｜直播（UnicodeEncodeError）
+- `星芽短剧` 星芽｜短剧（URLError）
+- `爱听音乐py` ♦｜爱听｜音乐（UnicodeEncodeError）
+- `影` 影（UnicodeEncodeError）
+- `短剧搜` 短剧搜（UnicodeEncodeError）
+- `漫国` 漫国（UnicodeEncodeError）
+- `库克` 库克（HTTPError）
+- `红果` 红果（UnicodeEncodeError）
+- `西瓜` 西瓜（UnicodeEncodeError）
+- `懂骗` 懂骗（UnicodeEncodeError）
+- `移动` 移动（UnicodeEncodeError）
+- `布布` 🐷布布（UnicodeEncodeError）
+- `哔幕` 哔哩4K（UnicodeEncodeError）
+- `我的哔哩` 我的哔哩（UnicodeEncodeError）
+- `华数` 🌀华数｜1920（UnicodeEncodeError）
+- `短剧｜聚合` 聚合剧➋（UnicodeEncodeError）
+- `哔哩直播` 📺哔哩｜点播（UnicodeEncodeError）
+- `剧王短剧` 剧王｜短剧（URLError）
+- `bilibili` B站｜星源（UnicodeEncodeError）
+- `爱听音乐` 📻爱听｜音乐（UnicodeEncodeError）
+- `咕噜1080p.py` 咕噜1080（UnicodeEncodeError）
+- `九合一版` 九合一版.py（UnicodeEncodeError）
+- `各种豆采集.py` 各种豆采集（UnicodeEncodeError）
+- `初见影视.py` 初见影视.py（UnicodeEncodeError）
+- `央库云` 🥇央视🔹大全（UnicodeEncodeError）
+- `央视影视` 🥇央视🔹栏目（UnicodeEncodeError）
+- `爪子` ☀爪子🔹秒播（UnicodeEncodeError）
+- `py_金牌` ☀金牌🔹备用（UnicodeEncodeError）
+- `py_瓜子` ☀瓜子🔹影院（UnicodeEncodeError）
+- `py_瓜瓜子` ☀呱子🔹备用（UnicodeEncodeError）
+- `世界听书` 世界 • 听书（UnicodeEncodeError）
+- `py_juok3` 剧OK[py]（not python）
+- `py_xlys` 雪落影视[py]（not python）
+- `py_dantatv` 蛋挞影视[py]（not python）
+- `py_apples` 苹果[py]（not python）
+- `小影` 小影（UnicodeEncodeError）
+- `聚搜影` 聚搜影视（HTTPError）
+- `人人影视` ♨️人人｜影视（UnicodeEncodeError）
+- `皮皮虾` ♨️皮虾｜皮皮（HTTPError）
+- `py_咖啡直播` ⚽咖啡🔹球赛（UnicodeEncodeError）
+- `py_6v` ☀六微🔹视频（HTTPError）
+- `py_周六影库` ☀周六🔹颖院（UnicodeEncodeError）
+- `py_华数` ☀华数🔹视频（UnicodeEncodeError）
+- `短剧┃搜索1` 🏠短剧┃搜1（HTTPError）
+- `短剧搜索` 🏠短剧┃搜2（HTTPError）
+- `fy` ♨️枫叶｜免扫（not python）
+- `七猫短剧` 🎬七猫┃短剧（not python）
+- `巨量` 巨量 | 采集（not cms payload）
+- `卧龙` 🌼卧龙┃影视🌼（not cms payload）
+- `pt` 移动｜星源（not cms payload）
+- `mgyy` 咪咕｜音乐（not cms payload）
+- `咪咕` 小咕｜星源（UnicodeEncodeError）
+- `小乐` 小乐｜星源（not cms payload）
+- `itv_08` 天堂┃弹幕（TimeoutError）
+- `csp_xml_天空` ❤天空资源（not cms payload）
+- `csp_xml_飞速` ❤飞速资源（not cms payload）
+- `旺旺短剧` 旺旺短剧（TimeoutError）
+- `CNTV低分辨` CNTV低分辨（TimeoutError）

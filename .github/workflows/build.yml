@@ -1,0 +1,36 @@
+name: build-tvbox
+
+on:
+  schedule:
+    - cron: "37 23 * * *"   # 每天 07:37（北京时间）自动构建
+  workflow_dispatch:         # 也可在 Actions 页面手动触发
+  push:
+    paths:
+      - "sources.json"
+      - "scripts/build.py"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 探活并生成配置
+        env:
+          WORKERS: "8"
+          TIMEOUT: "12"
+        run: python scripts/build.py
+
+      - name: 提交 dist
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: 自动更新接口 $(date '+%Y-%m-%d %H:%M')"
+          file_pattern: "dist/*"
+          branch: main
